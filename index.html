@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Ahmad Taufik Rafly | Portfolio Ocean</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul id="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <span class="badge">Selamat datang</span>
+                <h1>Ahmad Taufik <span class="ocean-text">Rafly</span></h1>
+                <p>Mahasiswa Informatika | <span class="typing">Berkomitmen untuk terus belajar, berkembang, dan menciptakan solusi berbasis teknologi.</span></p>
+                <div class="btn-group">
+                    <button class="btn-ocean" onclick="goToAbout()">Jelajahi</button>
+                    <button class="btn-outline-ocean" onclick="showMessage()">Terima Kasih</button>
+                </div>
+            </div>
+            <div class="hero-img">
+                <div class="img-border">
+                    <img src="me.jpg" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="about" class="section about-bg">
+    <div class="container">
+        <h2>Tentang Saya</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    Saya adalah mahasiswa Informatika di Universitas Siliwangi yang memiliki minat besar pada pengembangan web dan teknologi modern. 
+                    Saya senang mengeksplorasi cara kerja kode untuk menciptakan solusi digital yang fungsional dan indah.
+                </p>
+                <p>
+                    Selain fokus pada akademis, saya aktif dalam organisasi untuk mengasah kemampuan kepemimpinan dan kerja sama tim. 
+                    Bagi saya, komunikasi yang baik adalah kunci utama dalam keberhasilan setiap projek teknologi.
+                </p>
+            </div>
+            <div class="about-info">
+                <div class="info-item">
+                    <span class="info-label">Pendidikan</span>
+                    <span class="info-value">Informatika, Universitas Siliwangi</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Domisili</span>
+                    <span class="info-value">Ciamis, Indonesia</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Minat</span>
+                    <span class="info-value">Web Dev, UI/UX, Logic & Kpop</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <div class="container">
+        <h2>Skill & Projek</h2>
+        
+        <div class="card-grid">
+            <div class="card">
+                <div class="icon-box"><i class="fas fa-code"></i></div>
+                <h3>Frontend Development</h3>
+                <p>Memiliki pemahaman dasar hingga menengah dalam membangun tampilan website yang terstruktur, responsif, serta memperhatikan aspek kenyamanan pengguna (UX).</p>
+            </div>
+            <div class="card">
+                <div class="icon-box"><i class="fas fa-lightbulb"></i></div>
+                <h3>Problem Solving</h3>
+                <p>Terbiasa menyusun solusi berbasis logika dan algoritma, memecah permasalahan kompleks menjadi bagian kecil yang efektif dan efisien.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box"><i class="fas fa-users"></i></div>
+                <h3>Leadership</h3>
+                <p>Aktif dalam organisasi yang membentuk kemampuan komunikasi, koordinasi tim, serta pengambilan keputusan yang terarah dalam lingkungan kolaboratif.</p>
+            </div>
+        </div>
+
+        <div class="projek-container" style="margin-top: 60px;">
+            <div class="card-grid">
+                <div class="card project-card">
+                    <div class="icon-box"><i class="fas fa-globe"></i></div>
+                    <h3>Website Karang Taruna</h3>
+                    <p>Mengembangkan media publikasi kegiatan dan dokumentasi program kerja yang dirancang sederhana, informatif, dan mudah diakses masyarakat.</p>
+                </div>
+                <div class="card project-card">
+                    <div class="icon-box"><i class="fas fa-coffee"></i></div>
+                    <h3>Sistem Rekomendasi Kopi</h3>
+                    <p>Algoritma untuk mengukur preferensi rasa (keasaman, pahit, manis) guna memberikan rekomendasi jenis kopi berbasis parameter input pengguna.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact-bg">
+    <div class="container contact-container">
+        <h2>Hubungi Saya</h2>
+        <p class="contact-desc">Mari berkolaborasi untuk projek luar biasa berikutnya.</p>
+        
+        <button onclick="goToWhatsapp()" class="btn-wa">
+            <i class="fab fa-whatsapp"></i> Chat di WhatsApp
+        </button>
+        
+        <div class="social-links">
+          <a href="mailto:247006111106@stundt.unsil.ac.id" title="Kirim Email"><i class="fas fa-envelope"></i></a>
+    
+          <a href="https://instagram.com/r_fly2dsky" target="_blank" title="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+    
+          <a href="https://youtube.com/@Lucky9-6" target="_blank" title="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+    
+          <a href="https://linkedin.com/in/Ahmad Taufik R" target="_blank" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 Ahmad Taufik Rafly • Made with 💙 in Indonesia</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
